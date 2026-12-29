@@ -21,7 +21,7 @@ gem "jbuilder"
 # 8.1.3.1 still calls JSON.parse(json, options) in ::JSON.decode. Left on the 3.0.2
 # that ships with Ruby 4.0, no JSON request body parses at all -- /mcp and the worker
 # API both answer 500
-gem "json", "~> 3.1"
+gem "json", "~> 3.3"
 
 # MCP server implementation [https://github.com/modelcontextprotocol/ruby-sdk]
 gem "mcp"
@@ -54,7 +54,7 @@ gem "kamal", require: false
 gem "thruster", require: false
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
-gem "image_processing", "~> 2.2"
+gem "image_processing", "~> 2.3"
 # image_processing 2.0 made its backends soft dependencies: whichever one you
 # want has to be named here, or it installs with no way to process anything.
 # vips, because libvips is what the image carries -- ImageMagick is not there,
@@ -88,7 +88,7 @@ end
 
 gem "rouge", "~> 5.1"
 
-gem "reactionview", "~> 0.6.1"
+gem "reactionview", "~> 0.6.2"
 gem "herb", "~> 0.11.1"
 
 gem "web-push", "~> 3.1"
